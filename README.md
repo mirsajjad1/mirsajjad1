@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>💻 Aspiring Full Stack Developer  <br>🚀 Currently learning Python & Backend Development  <br>🎯 Goal: Become a professional developer and build real-world systems  <br>
+<br>💻 Full Stack Developer  <br>🚀 Currently learning Python & Backend Development  <br>🎯 Goal: Become a professional developer and build real-world systems  <br>
 
 
 ## 🌐 Socials:
